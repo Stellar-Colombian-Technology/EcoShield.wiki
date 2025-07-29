@@ -1,5 +1,3 @@
-# Glosario
-
 - *API*: Interfaz para que diferentes programas interactúen entre sí.
 - *Celery*: Librería Python para tareas asíncronas.
 - *Copernicus*: Programa de la Unión Europea para observación terrestre con satélites.
