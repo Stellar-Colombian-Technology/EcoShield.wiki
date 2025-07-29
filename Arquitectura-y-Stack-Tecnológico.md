@@ -1,4 +1,4 @@
-# Arquitectura y Stack Tecnológico
+
 
 ## Descripción general
 EcoShield360 es una aplicación móvil avanzada que integra múltiples tecnologías para monitoreo ambiental en América Latina y el Caribe.
